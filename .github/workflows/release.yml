@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   release:
-    uses: grafana/xk6/.github/workflows/extension-release.yml@971105042f8d3aaedd9a6b3e6b46561f92910eb3 # v1.4.15
+    uses: grafana/xk6/.github/workflows/extension-release.yml@285480ab54df13b76bf1ccff19b12dd14a2ec85b # v1.5.3
     permissions:
       contents: write
     with:
